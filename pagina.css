@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ac4d87' fill-opacity='0.4' fill-rule='evenodd'%3E%3Cpath d='M5 0h1L0 6V5zM6 5v1H5z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-color: #ffd5e4;
+    border-radius: 50px;
+    margin: 30px;
+}
+
+.dentro {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+}
+
+.dentro img {
+    width: 150px;
+    height: 200px;
+}
+
+
+.princ img {
+    width: 400px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    gap: 40px;
+}
+
+.texto h1 {
+    font-size: 30px;
+}
+
+.texto p {
+    font-size: 20px;
+}
+
+button {
+    width: 80px;
+    height: 40px;
+    text-align: center;
+    background-color: #f9a8b4;
+}
+
+.fina button {
+    display: flex;
+    text-align: center;
+    width: 115px;
+    height: 30px;
+}
+
+.add {
+    display: flex;
+    gap: 30px;
+}
+
+.add button {
+    width: 80px;
+    height: 40px;
+}
+
+.voltar button {
+    width: 50px;
+    height: 30px;
+}
+
+.voltar {
+    display: flex;
+    text-decoration: none;
+}
+
+@media(max-width: 320px) {
+    .tudo {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .princ img {
+        width: 230px;
+    }
+
+    .add, .fina, .voltar{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+}
+
+
+@media(max-width: 768px){
+    .tudo{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .dentro{
+        display: flex;
+        flex-direction: row;
+    }
+}
